@@ -53,7 +53,7 @@ The tests run the actual adapter against a local HTTP fixture to check recovery 
 
 ## Run the integration fixture
 
-From the adapter checkout at `packages/mayhem-adapter-stdio/` inside [Mayhem](https://github.com/miyu4u/mayhem), run the commands below with Python 3 and Cargo's default target directories. If you set `CARGO_TARGET_DIR`, pass the actual paths to the built binaries.
+From the adapter checkout at `packages/mayhem-adapter-stdio/` inside [Mayhem](https://github.com/miyu4u/mayhem-interconnect), run the commands below with Python 3 and Cargo's default target directories. If you set `CARGO_TARGET_DIR`, pass the actual paths to the built binaries.
 
 ```sh
 cargo build --locked --manifest-path ../mayhem-server/Cargo.toml -p mayhem-core -p mayhem-migrations

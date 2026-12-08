@@ -61,7 +61,7 @@ python3 tests/runtime/test_protocol.py -v
 
 ## 통합 fixture 실행
 
-[Mayhem](https://github.com/miyu4u/mayhem)의 `packages/mayhem-adapter-stdio/` 체크아웃에서 Python 3와 Cargo 기본 출력 디렉터리를 사용해 실행합니다. `CARGO_TARGET_DIR`를 지정했다면 옵션에 실제 바이너리 경로를 전달합니다.
+[Mayhem](https://github.com/miyu4u/mayhem-interconnect)의 `packages/mayhem-adapter-stdio/` 체크아웃에서 Python 3와 Cargo 기본 출력 디렉터리를 사용해 실행합니다. `CARGO_TARGET_DIR`를 지정했다면 옵션에 실제 바이너리 경로를 전달합니다.
 
 ```sh
 cargo build --locked --manifest-path ../mayhem-server/Cargo.toml -p mayhem-core -p mayhem-migrations
